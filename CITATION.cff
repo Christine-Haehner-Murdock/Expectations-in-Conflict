@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Expectations in Conflict: Value, Role and Program Choices in Four Model Families"
+authors:
+  - family-names: "Hähner-Murdock"
+    given-names: "Christine"
+    orcid: "https://orcid.org/0009-0007-5868-8011"
+version: "1.1"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25731792"
+license: CC-BY-4.0
+type: report
+url: "https://christine-haehner-murdock.github.io/papers/expectations-in-conflict/"
+repository-artifact: "https://zenodo.org/records/25731792"
